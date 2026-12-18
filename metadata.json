@@ -1,0 +1,6 @@
+{
+  "name": "MPFB2 Asset Studio",
+  "description": "Conector oficial da documentação e catálogo de assets do MakeHuman e MPFB2 para Blender com mapeamento de personagens e preview 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
